@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Roberto Finelli",
+    "description": "",
+    "home_page_url": "https://roberto-finelli.github.io",
+    "feed_url": "https://roberto-finelli.github.io/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Roberto Finelli"
+    },
+    "items": [
+    ]
+}
